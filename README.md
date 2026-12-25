@@ -14,6 +14,8 @@ A backend application for managing student records, built with Java and Maven.
 
 - Java
 - Maven
+- Spring Boot
+- Mariadb(SQL)
 
 ## Project Structure
 
